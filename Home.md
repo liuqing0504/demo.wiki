@@ -1,3 +1,5 @@
+
+
 #1.部署文档
 
 ***
@@ -53,8 +55,8 @@ talendjob:https://accenturecio08.visualstudio.com/BRIASolDel_7438/CDC%20Liquid_4
 检测:show partitions acndotcom_7438_middle.adobe_firstTime_data;show partitions acndotcom_7438_config.basic_firstTime_config
 
 * acndotcom22_meger_database_firstTime_90New ,startTime=2016-09-01，如果没特殊要求，时间可以不用传递
-检测:show partitions acndotcom_7438_final.data_visualization_firstTime;select count(*) from acndotcom_7438_final.data_visualization_firstTime;
-select count(*) from  acndotcom_7438_final.page_titles_final_first;
+检测:show partitions acndotcom_7438_final.data_visualization_firstTime;select count(1) from acndotcom_7438_final.data_visualization_firstTime;
+select count(1) from  acndotcom_7438_final.page_titles_final_first;
 
 
 

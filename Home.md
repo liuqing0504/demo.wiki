@@ -35,8 +35,8 @@ talendjob:https://accenturecio08.visualstudio.com/BRIASolDel_7438/CDC%20Liquid_4
 检测:hadoop fs -ls /data/raw/cio/acndotcom/adobe  ,观察时间和日期是否正确
 
 * acndotcom22_costauto 不需要传递参数
-检测:select count(*) from acndotcom_7438_cost.display_impression_cost;
-     select count(*) from acndotcom_7438_cost.productivity_cost;
+检测:select count(1) from acndotcom_7438_cost.display_impression_cost;
+     select count(1) from acndotcom_7438_cost.productivity_cost;
 
 * acndotcom22_socialMedia_auto 不需要传递参数
 检测:show partitions acndotcom_7438_cost.Facebook_Organic;
